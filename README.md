@@ -1,3 +1,3 @@
 # MDMS
-Manufacture data managment system for pharmaceutical plant.
+Manufacture data managment system
 
